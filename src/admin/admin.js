@@ -9,7 +9,13 @@ const CONDITIONS = ['New, factory sealed', 'New, open box', 'Used, complete', 'U
 const app = document.getElementById('app');
 const modal = document.getElementById('modal');
 const modalBody = document.getElementById('modal-body');
-const cfg = await fetch('site.config.json', { cache: 'no-store' }).then((r) => r.json());
+let cfg;
+try {
+  cfg = await fetch('site.config.json', { cache: 'no-store' }).then((r) => r.json());
+} catch (e) {
+  app.innerHTML = `<p class="error">The admin couldn't start: ${esc(e.message)}. Try reloading the page.</p>`;
+  throw e;
+}
 const RAW = cfg.rawBase || `https://raw.githubusercontent.com/${cfg.owner}/${cfg.publicRepo}/${cfg.branch}/content/`;
 
 const S = {
