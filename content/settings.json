@@ -1,0 +1,13 @@
+{
+  "siteTitle": "Lake Wylie LEGO Sale",
+  "tagline": "Factory-sealed LEGO sets from a personal collection, with local pickup in the Lake Wylie area.",
+  "messengerUsername": "",
+  "pickup": {
+    "name": "Field Day Park",
+    "address": "1101 Field Day Lane, Clover, SC 29710",
+    "area": "Lake Wylie area, South Carolina",
+    "note": "Pickup by arrangement.",
+    "mapsUrl": "https://www.google.com/maps/dir/?api=1&destination=1101+Field+Day+Lane,+Clover,+SC+29710"
+  },
+  "paymentNote": "Payment is arranged at pickup. No online checkout."
+}

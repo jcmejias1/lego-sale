@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob: https://raw.githubusercontent.com; connect-src https://api.github.com https://raw.githubusercontent.com; script-src 'self'; style-src 'self' 'unsafe-inline'; frame-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex, nofollow">
+<title>Admin · LEGO Sale</title>
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="admin.css">
+<script type="module" src="admin.js"></script>
+</head>
+<body>
+<header class="bar">
+  <strong class="logo">LEGO Sale · Admin</strong>
+  <nav id="nav" hidden>
+    <a href="#/list">Inventory</a><a href="#/review">Review <span id="review-count" class="pill"></span></a><a href="#/settings">Settings</a><a href="#/data">Import / Export</a>
+    <a href="../" target="_blank" rel="noopener">View site ↗</a>
+    <button type="button" id="signout" class="linkish">Sign out</button>
+  </nav>
+</header>
+<main id="app"><p class="pad">Loading…</p></main>
+<footer id="savebar" class="savebar" hidden>
+  <span id="save-status" role="status" aria-live="polite"></span>
+  <button type="button" id="save" class="primary">Save &amp; publish</button>
+</footer>
+<dialog id="modal"><div id="modal-body"></div></dialog>
+</body>
+</html>

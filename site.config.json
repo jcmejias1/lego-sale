@@ -1,0 +1,9 @@
+{
+  "siteUrl": "https://jcmejias1.github.io/lego-sale",
+  "basePath": "/lego-sale/",
+  "owner": "jcmejias1",
+  "publicRepo": "lego-sale",
+  "privateRepo": "lego-sale-private",
+  "branch": "main",
+  "inventoryPath": "data/inventory.json"
+}

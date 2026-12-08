@@ -1,0 +1,13 @@
+{
+  "name": "lego-sale",
+  "private": true,
+  "type": "module",
+  "description": "Personal LEGO sale storefront (static, GitHub Pages) with a GitHub-backed admin.",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "derive": "node scripts/derive.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "serve": "node scripts/serve.mjs"
+  },
+  "engines": { "node": ">=20" }
+}
