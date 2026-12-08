@@ -2220,5 +2220,159 @@
     ],
     "ogImage": "img/cs6901-the-office-dunder-mifflin-scranton-branch-construction-set/og.jpg",
     "updatedAt": "2026-12-08"
+  },
+  {
+    "id": "ab6a7a4487d2",
+    "slug": "21331-sonic-the-hedgehog-green-hill-zone",
+    "setNumber": "21331",
+    "name": "Sonic the Hedgehog – Green Hill Zone",
+    "brand": "LEGO",
+    "theme": "Ideas",
+    "year": 2022,
+    "pieces": 1125,
+    "ages": "18+",
+    "tags": [],
+    "condition": "New, factory sealed",
+    "status": "available",
+    "featured": false,
+    "price": 50,
+    "quantity": null,
+    "description": "The first level of the classic Sonic game, brick-built: the checkered Green Hill Zone with its famous loop, golden rings, Badniks and Dr. Eggman in his flying machine, plus a brick-built Sonic. A LEGO Ideas fan design (#039) and a colorful display piece for retro gaming fans.",
+    "highlights": [
+      "LEGO Ideas #039",
+      "1,125 pieces",
+      "Sonic, Dr. Eggman and Badniks"
+    ],
+    "images": [
+      {
+        "path": "img/21331-sonic-the-hedgehog-green-hill-zone/actual-1",
+        "kind": "actual",
+        "caption": "Front of box",
+        "alt": "Sonic the Hedgehog – Green Hill Zone (21331): front of box, photo of the actual item",
+        "widths": [
+          480,
+          960,
+          1600
+        ],
+        "formats": [
+          "webp",
+          "jpg"
+        ],
+        "w": 5696,
+        "h": 3712
+      },
+      {
+        "path": "img/21331-sonic-the-hedgehog-green-hill-zone/official-1",
+        "kind": "official",
+        "caption": "Official LEGO product image (built model)",
+        "alt": "Sonic the Hedgehog – Green Hill Zone (21331) built model, official LEGO product image",
+        "widths": [
+          480,
+          960
+        ],
+        "formats": [
+          "webp",
+          "jpg"
+        ],
+        "w": 1200,
+        "h": 699
+      },
+      {
+        "path": "img/21331-sonic-the-hedgehog-green-hill-zone/actual-2",
+        "kind": "actual",
+        "caption": "Front and bottom edge of box",
+        "alt": "Sonic the Hedgehog – Green Hill Zone (21331): front and bottom edge of box, photo of the actual item",
+        "widths": [
+          480,
+          960,
+          1600
+        ],
+        "formats": [
+          "webp",
+          "jpg"
+        ],
+        "w": 5712,
+        "h": 3483
+      }
+    ],
+    "ogImage": "img/21331-sonic-the-hedgehog-green-hill-zone/og.jpg",
+    "updatedAt": "2026-12-08"
+  },
+  {
+    "id": "43d2dda3b51b",
+    "slug": "10291-queer-eye-the-fab-5-loft",
+    "setNumber": "10291",
+    "name": "Queer Eye – The Fab 5 Loft",
+    "brand": "LEGO",
+    "theme": "Creator Expert",
+    "year": 2021,
+    "pieces": 974,
+    "ages": "18+",
+    "tags": [],
+    "condition": "New, factory sealed",
+    "status": "available",
+    "featured": false,
+    "price": 45,
+    "quantity": null,
+    "description": "The Fab 5's loft from Queer Eye, with a lounge, kitchen and makeover spaces packed with small details. It comes with minifigures of Tan, Jonathan, Bobby, Karamo and Antoni, and makes a fun, upbeat display piece for fans of the show.",
+    "highlights": [
+      "Tan, Jonathan, Bobby, Karamo and Antoni minifigures",
+      "974 pieces",
+      "Detailed loft with makeover scenes"
+    ],
+    "images": [
+      {
+        "path": "img/10291-queer-eye-the-fab-5-loft/actual-1",
+        "kind": "actual",
+        "caption": "Front of box",
+        "alt": "Queer Eye – The Fab 5 Loft (10291): front of box, photo of the actual item",
+        "widths": [
+          480,
+          960,
+          1600
+        ],
+        "formats": [
+          "webp",
+          "jpg"
+        ],
+        "w": 4032,
+        "h": 3024
+      },
+      {
+        "path": "img/10291-queer-eye-the-fab-5-loft/official-1",
+        "kind": "official",
+        "caption": "Official LEGO product image (built model)",
+        "alt": "Queer Eye – The Fab 5 Loft (10291) built model, official LEGO product image",
+        "widths": [
+          480,
+          960
+        ],
+        "formats": [
+          "webp",
+          "jpg"
+        ],
+        "w": 1592,
+        "h": 888
+      },
+      {
+        "path": "img/10291-queer-eye-the-fab-5-loft/actual-2",
+        "kind": "actual",
+        "caption": "Back of box",
+        "alt": "Queer Eye – The Fab 5 Loft (10291): back of box, photo of the actual item",
+        "widths": [
+          480,
+          960,
+          1600
+        ],
+        "formats": [
+          "webp",
+          "jpg"
+        ],
+        "w": 4032,
+        "h": 3024
+      }
+    ],
+    "ogImage": "img/10291-queer-eye-the-fab-5-loft/og.jpg",
+    "updatedAt": "2026-12-08"
   }
 ]
