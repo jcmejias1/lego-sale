@@ -26,10 +26,11 @@ export class GitHub {
   constructor(token, cfg) {
     this.token = token;
     this.cfg = cfg;
+    this.api = cfg.apiBase || API;
   }
 
   async req(method, path, body) {
-    const res = await fetch(`${API}${path}`, {
+    const res = await fetch(`${this.api}${path}`, {
       method,
       headers: {
         Accept: 'application/vnd.github+json',

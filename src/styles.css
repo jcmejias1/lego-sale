@@ -182,3 +182,4 @@ textarea { width: 100%; font: inherit; padding: .7rem; border: 2px solid var(--l
 .hero > *, .grid > *, .product > *, .pickup-section > *, .f-row > * { min-width: 0; }
 .hero-art { width: 100%; }
 html, body { overflow-x: hidden; }
+[hidden] { display: none !important; }

@@ -10,7 +10,7 @@ const app = document.getElementById('app');
 const modal = document.getElementById('modal');
 const modalBody = document.getElementById('modal-body');
 const cfg = await fetch('site.config.json', { cache: 'no-store' }).then((r) => r.json());
-const RAW = `https://raw.githubusercontent.com/${cfg.owner}/${cfg.publicRepo}/${cfg.branch}/content/`;
+const RAW = cfg.rawBase || `https://raw.githubusercontent.com/${cfg.owner}/${cfg.publicRepo}/${cfg.branch}/content/`;
 
 const S = {
   gh: null, user: null, inv: null, invSha: null, savedJson: '',
