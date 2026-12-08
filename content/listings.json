@@ -2237,5 +2237,65 @@
     ],
     "ogImage": "img/71371-propeller-mario-power-up-pack/og.jpg",
     "updatedAt": "2026-12-08"
+  },
+  {
+    "id": "4d3bc2399ade",
+    "slug": "cs6901-the-office-dunder-mifflin-scranton-branch-construction-set",
+    "setNumber": "CS6901",
+    "name": "The Office: Dunder Mifflin Scranton Branch Construction Set",
+    "brand": "PhatMojo (not LEGO)",
+    "theme": "Other brands",
+    "year": null,
+    "pieces": 369,
+    "ages": "14+",
+    "tags": [],
+    "condition": "New, factory sealed",
+    "status": "available",
+    "featured": false,
+    "price": 15,
+    "quantity": null,
+    "description": "A licensed building-brick set of the Dunder Mifflin office from The Office, with three minifigures. Not made by LEGO.",
+    "highlights": [
+      "369 pieces",
+      "3 minifigures"
+    ],
+    "images": [
+      {
+        "path": "img/cs6901-the-office-dunder-mifflin-scranton-branch-construction-set/actual-1",
+        "kind": "actual",
+        "caption": "Front of box",
+        "alt": "The Office: Dunder Mifflin Scranton Branch Construction Set (CS6901): front of box, photo of the actual item",
+        "widths": [
+          480,
+          960,
+          1600
+        ],
+        "formats": [
+          "webp",
+          "jpg"
+        ],
+        "w": 5712,
+        "h": 4199
+      },
+      {
+        "path": "img/cs6901-the-office-dunder-mifflin-scranton-branch-construction-set/actual-2",
+        "kind": "actual",
+        "caption": "Back of box",
+        "alt": "The Office: Dunder Mifflin Scranton Branch Construction Set (CS6901): back of box, photo of the actual item",
+        "widths": [
+          480,
+          960,
+          1600
+        ],
+        "formats": [
+          "webp",
+          "jpg"
+        ],
+        "w": 5712,
+        "h": 4284
+      }
+    ],
+    "ogImage": "img/cs6901-the-office-dunder-mifflin-scranton-branch-construction-set/og.jpg",
+    "updatedAt": "2026-12-08"
   }
 ]
