@@ -200,6 +200,84 @@
     "updatedAt": "2026-12-08"
   },
   {
+    "id": "a89d33e5b5c0",
+    "slug": "77050-nooks-cranny-and-rosies-house",
+    "setNumber": "77050",
+    "name": "Nook's Cranny & Rosie's House",
+    "brand": "LEGO",
+    "theme": "Animal Crossing",
+    "year": 2024,
+    "pieces": 535,
+    "ages": "7+",
+    "tags": [],
+    "condition": "New, factory sealed",
+    "status": "sold",
+    "featured": false,
+    "price": 45,
+    "quantity": null,
+    "description": "Two buildings in one box: Tom Nook's shop with its striped awnings and Rosie's pink-door cottage, plus a bike, café table and fruit tree. One of the larger Animal Crossing sets and a centerpiece for any collection.",
+    "highlights": [
+      "Tom Nook and Rosie figures",
+      "Shop plus a furnished house",
+      "Bicycle and outdoor café"
+    ],
+    "images": [
+      {
+        "path": "img/77050-nooks-cranny-and-rosies-house/actual-1",
+        "kind": "actual",
+        "caption": "Front of box",
+        "alt": "Nook's Cranny & Rosie's House (77050): front of box, photo of the actual item",
+        "widths": [
+          480,
+          960,
+          1600
+        ],
+        "formats": [
+          "webp",
+          "jpg"
+        ],
+        "w": 5712,
+        "h": 4070
+      },
+      {
+        "path": "img/77050-nooks-cranny-and-rosies-house/official-1",
+        "kind": "official",
+        "caption": "Official LEGO product image (built model)",
+        "alt": "Nook's Cranny & Rosie's House (77050) built model, official LEGO product image",
+        "widths": [
+          480,
+          960,
+          1600
+        ],
+        "formats": [
+          "webp",
+          "jpg"
+        ],
+        "w": 3840,
+        "h": 1916
+      },
+      {
+        "path": "img/77050-nooks-cranny-and-rosies-house/actual-2",
+        "kind": "actual",
+        "caption": "Back of box (in storage)",
+        "alt": "Nook's Cranny & Rosie's House (77050): back of box (in storage), photo of the actual item",
+        "widths": [
+          480,
+          960,
+          1600
+        ],
+        "formats": [
+          "webp",
+          "jpg"
+        ],
+        "w": 4284,
+        "h": 5712
+      }
+    ],
+    "ogImage": "img/77050-nooks-cranny-and-rosies-house/og.jpg",
+    "updatedAt": "2026-12-10"
+  },
+  {
     "id": "8528ce169bcd",
     "slug": "77052-kks-concert-at-the-plaza",
     "setNumber": "77052",
@@ -842,6 +920,84 @@
     "updatedAt": "2026-12-08"
   },
   {
+    "id": "0af744515a05",
+    "slug": "75379-r2-d2",
+    "setNumber": "75379",
+    "name": "R2-D2",
+    "brand": "LEGO",
+    "theme": "Star Wars",
+    "year": 2024,
+    "pieces": null,
+    "ages": null,
+    "tags": [],
+    "condition": "New, factory sealed",
+    "status": "sold",
+    "featured": false,
+    "price": 60,
+    "quantity": null,
+    "description": "A brick-built R2-D2 from the LEGO Star Wars 25th anniversary line, with a display plaque and a mini R2-D2 minifigure. Big enough to stand out on a desk or shelf, and a great gift for any Star Wars fan.",
+    "highlights": [
+      "Brick-built R2-D2 model",
+      "Display plaque",
+      "25th anniversary of LEGO Star Wars"
+    ],
+    "images": [
+      {
+        "path": "img/75379-r2-d2/official-1",
+        "kind": "official",
+        "caption": "Official LEGO product image (built model)",
+        "alt": "R2-D2 (75379) built model, official LEGO product image",
+        "widths": [
+          480,
+          960,
+          1600
+        ],
+        "formats": [
+          "webp",
+          "jpg"
+        ],
+        "w": 2400,
+        "h": 2008
+      },
+      {
+        "path": "img/75379-r2-d2/actual-1",
+        "kind": "actual",
+        "caption": "Back of box",
+        "alt": "R2-D2 (75379): back of box, photo of the actual item",
+        "widths": [
+          480,
+          960,
+          1600
+        ],
+        "formats": [
+          "webp",
+          "jpg"
+        ],
+        "w": 4284,
+        "h": 5712
+      },
+      {
+        "path": "img/75379-r2-d2/actual-2",
+        "kind": "actual",
+        "caption": "Side of box",
+        "alt": "R2-D2 (75379): side of box, photo of the actual item",
+        "widths": [
+          480,
+          960,
+          1600
+        ],
+        "formats": [
+          "webp",
+          "jpg"
+        ],
+        "w": 5712,
+        "h": 3670
+      }
+    ],
+    "ogImage": "img/75379-r2-d2/og.jpg",
+    "updatedAt": "2026-12-10"
+  },
+  {
     "id": "e96065caffb3",
     "slug": "76382-hogwarts-moment-transfiguration-class",
     "setNumber": "76382",
@@ -1030,6 +1186,101 @@
     "updatedAt": "2026-12-08"
   },
   {
+    "id": "d5447ab04279",
+    "slug": "76396-hogwarts-moment-divination-class",
+    "setNumber": "76396",
+    "name": "Hogwarts Moment: Divination Class",
+    "brand": "LEGO",
+    "theme": "Harry Potter",
+    "year": 2022,
+    "pieces": 297,
+    "ages": "8+",
+    "tags": [],
+    "condition": "New, factory sealed",
+    "status": "sold",
+    "featured": false,
+    "price": 35,
+    "quantity": 3,
+    "description": "Professor Trelawney's tower classroom in a purple spell-book design, with crystal balls, teacups and cozy seating. It comes with Trelawney, Harry Potter and Parvati Patil. It's a charming companion to the other Hogwarts Moment books.",
+    "highlights": [
+      "Professor Trelawney, Harry Potter and Parvati Patil",
+      "Opens into a Divination classroom",
+      "Pairs with other Hogwarts Moment sets"
+    ],
+    "images": [
+      {
+        "path": "img/76396-hogwarts-moment-divination-class/actual-1",
+        "kind": "actual",
+        "caption": "Front of box",
+        "alt": "Hogwarts Moment: Divination Class (76396): front of box, photo of the actual item",
+        "widths": [
+          480,
+          960,
+          1600
+        ],
+        "formats": [
+          "webp",
+          "jpg"
+        ],
+        "w": 4154,
+        "h": 5339
+      },
+      {
+        "path": "img/76396-hogwarts-moment-divination-class/official-1",
+        "kind": "official",
+        "caption": "Official LEGO product image (built model)",
+        "alt": "Hogwarts Moment: Divination Class (76396) built model, official LEGO product image",
+        "widths": [
+          480,
+          960,
+          1600
+        ],
+        "formats": [
+          "webp",
+          "jpg"
+        ],
+        "w": 1600,
+        "h": 812
+      },
+      {
+        "path": "img/76396-hogwarts-moment-divination-class/actual-2",
+        "kind": "actual",
+        "caption": "Hogwarts Moment boxes in storage",
+        "alt": "Hogwarts Moment: Divination Class (76396): hogwarts moment boxes in storage, photo of the actual item",
+        "widths": [
+          480,
+          960,
+          1600
+        ],
+        "formats": [
+          "webp",
+          "jpg"
+        ],
+        "w": 5712,
+        "h": 4284
+      },
+      {
+        "path": "img/76396-hogwarts-moment-divination-class/actual-3",
+        "kind": "actual",
+        "caption": "More copies",
+        "alt": "Hogwarts Moment: Divination Class (76396): more copies, photo of the actual item",
+        "widths": [
+          480,
+          960,
+          1600
+        ],
+        "formats": [
+          "webp",
+          "jpg"
+        ],
+        "w": 5712,
+        "h": 4284
+      }
+    ],
+    "ogImage": "img/76396-hogwarts-moment-divination-class/og.jpg",
+    "updatedAt": "2026-12-10"
+  },
+  {
     "id": "af80eecba21f",
     "slug": "76386-hogwarts-polyjuice-potion-mistake",
     "setNumber": "76386",
@@ -1106,6 +1357,100 @@
     ],
     "ogImage": "img/76386-hogwarts-polyjuice-potion-mistake/og.jpg",
     "updatedAt": "2026-12-08"
+  },
+  {
+    "id": "1fad29635cd0",
+    "slug": "76402-hogwarts-dumbledores-office",
+    "setNumber": "76402",
+    "name": "Hogwarts: Dumbledore's Office",
+    "brand": "LEGO",
+    "theme": "Harry Potter",
+    "year": 2022,
+    "pieces": 654,
+    "ages": "8+",
+    "tags": [],
+    "condition": "New, factory sealed",
+    "status": "sold",
+    "featured": false,
+    "price": 60,
+    "quantity": null,
+    "description": "Dumbledore's tower office, with the Sorting Hat, Fawkes and plenty of magical details, plus six minifigures: Albus Dumbledore, Madam Pince, Argus Filch, Severus Snape, Harry Potter and Hermione Granger. It also connects to other modular Hogwarts sets.",
+    "highlights": [
+      "6 minifigures including Dumbledore and Snape",
+      "Tall castle tower build",
+      "Connects with other Hogwarts sets"
+    ],
+    "images": [
+      {
+        "path": "img/76402-hogwarts-dumbledores-office/actual-1",
+        "kind": "actual",
+        "caption": "Front of box",
+        "alt": "Hogwarts: Dumbledore's Office (76402): front of box, photo of the actual item",
+        "widths": [
+          480,
+          960,
+          1600
+        ],
+        "formats": [
+          "webp",
+          "jpg"
+        ],
+        "w": 5712,
+        "h": 4284
+      },
+      {
+        "path": "img/76402-hogwarts-dumbledores-office/official-1",
+        "kind": "official",
+        "caption": "Official LEGO product image (built model)",
+        "alt": "Hogwarts: Dumbledore's Office (76402) built model, official LEGO product image",
+        "widths": [
+          480,
+          960
+        ],
+        "formats": [
+          "webp",
+          "jpg"
+        ],
+        "w": 1250,
+        "h": 1600
+      },
+      {
+        "path": "img/76402-hogwarts-dumbledores-office/actual-2",
+        "kind": "actual",
+        "caption": "Back of box",
+        "alt": "Hogwarts: Dumbledore's Office (76402): back of box, photo of the actual item",
+        "widths": [
+          480,
+          960,
+          1600
+        ],
+        "formats": [
+          "webp",
+          "jpg"
+        ],
+        "w": 4284,
+        "h": 4468
+      },
+      {
+        "path": "img/76402-hogwarts-dumbledores-office/actual-3",
+        "kind": "actual",
+        "caption": "In storage",
+        "alt": "Hogwarts: Dumbledore's Office (76402): in storage, photo of the actual item",
+        "widths": [
+          480,
+          960,
+          1600
+        ],
+        "formats": [
+          "webp",
+          "jpg"
+        ],
+        "w": 5712,
+        "h": 4284
+      }
+    ],
+    "ogImage": "img/76402-hogwarts-dumbledores-office/og.jpg",
+    "updatedAt": "2026-12-10"
   },
   {
     "id": "c64ea1fbcc86",
@@ -1247,6 +1592,188 @@
     ],
     "ogImage": "img/71797-destinys-bounty-race-against-time/og.jpg",
     "updatedAt": "2026-12-08"
+  },
+  {
+    "id": "aea90427df9b",
+    "slug": "71772-the-crystal-king",
+    "setNumber": "71772",
+    "name": "The Crystal King",
+    "brand": "LEGO",
+    "theme": "NINJAGO",
+    "year": 2022,
+    "pieces": 722,
+    "ages": "9+",
+    "tags": [],
+    "condition": "New, factory sealed",
+    "status": "sold",
+    "featured": false,
+    "price": 120,
+    "quantity": null,
+    "description": "The multi-armed Crystal King towers over the ninja as a big brick-built figure with glowing pink crystal weapons and wings. It's dramatic on display and a key villain from the NINJAGO Crystalized story.",
+    "highlights": [
+      "Large Crystal King figure",
+      "Crystal weapons and wings",
+      "NINJAGO Crystalized"
+    ],
+    "images": [
+      {
+        "path": "img/71772-the-crystal-king/actual-1",
+        "kind": "actual",
+        "caption": "Front of box",
+        "alt": "The Crystal King (71772): front of box, photo of the actual item",
+        "widths": [
+          480,
+          960,
+          1600
+        ],
+        "formats": [
+          "webp",
+          "jpg"
+        ],
+        "w": 3969,
+        "h": 5712
+      },
+      {
+        "path": "img/71772-the-crystal-king/official-1",
+        "kind": "official",
+        "caption": "Official LEGO product image (built model)",
+        "alt": "The Crystal King (71772) built model, official LEGO product image",
+        "widths": [
+          480,
+          960,
+          1600
+        ],
+        "formats": [
+          "webp",
+          "jpg"
+        ],
+        "w": 1600,
+        "h": 1088
+      }
+    ],
+    "ogImage": "img/71772-the-crystal-king/og.jpg",
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "id": "e50e7bdaa48d",
+    "slug": "71767-ninja-dojo-temple",
+    "setNumber": "71767",
+    "name": "Ninja Dojo Temple",
+    "brand": "LEGO",
+    "theme": "NINJAGO",
+    "year": 2022,
+    "pieces": 1394,
+    "ages": "8+",
+    "tags": [],
+    "condition": "New, factory sealed",
+    "status": "sold",
+    "featured": false,
+    "price": 150,
+    "quantity": null,
+    "description": "A grand training temple with a red-roofed dojo, an arched bridge, a battle mech and a large cast of minifigures. Lots of play features and a classic NINJAGO look, at 1,394 pieces.",
+    "highlights": [
+      "1,394 pieces",
+      "Temple, bridge and mech",
+      "Big minifigure lineup"
+    ],
+    "images": [
+      {
+        "path": "img/71767-ninja-dojo-temple/actual-1",
+        "kind": "actual",
+        "caption": "Front of box",
+        "alt": "Ninja Dojo Temple (71767): front of box, photo of the actual item",
+        "widths": [
+          480,
+          960,
+          1600
+        ],
+        "formats": [
+          "webp",
+          "jpg"
+        ],
+        "w": 5712,
+        "h": 4284
+      },
+      {
+        "path": "img/71767-ninja-dojo-temple/official-1",
+        "kind": "official",
+        "caption": "Official LEGO product image (built model)",
+        "alt": "Ninja Dojo Temple (71767) built model, official LEGO product image",
+        "widths": [
+          480,
+          960
+        ],
+        "formats": [
+          "webp",
+          "jpg"
+        ],
+        "w": 1484,
+        "h": 1200
+      }
+    ],
+    "ogImage": "img/71767-ninja-dojo-temple/og.jpg",
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "id": "cf06db63fdb4",
+    "slug": "21319-central-perk",
+    "setNumber": "21319",
+    "name": "Central Perk",
+    "brand": "LEGO",
+    "theme": "Ideas",
+    "year": 2019,
+    "pieces": 1070,
+    "ages": "16+",
+    "tags": [],
+    "condition": "New, factory sealed",
+    "status": "sold",
+    "featured": false,
+    "price": 100,
+    "quantity": null,
+    "description": "The coffee house from F·R·I·E·N·D·S, the TV series: the famous orange couch, the counter and the TV-studio set lighting, with minifigures of the six friends and Gunther. A LEGO Ideas fan design (#027) and a nostalgic display piece.",
+    "highlights": [
+      "LEGO Ideas #027",
+      "1,070 pieces",
+      "Six friends plus Gunther"
+    ],
+    "images": [
+      {
+        "path": "img/21319-central-perk/actual-1",
+        "kind": "actual",
+        "caption": "Front of box",
+        "alt": "Central Perk (21319): front of box, photo of the actual item",
+        "widths": [
+          480,
+          960,
+          1600
+        ],
+        "formats": [
+          "webp",
+          "jpg"
+        ],
+        "w": 5426,
+        "h": 3855
+      },
+      {
+        "path": "img/21319-central-perk/official-1",
+        "kind": "official",
+        "caption": "Official LEGO product image (built model)",
+        "alt": "Central Perk (21319) built model, official LEGO product image",
+        "widths": [
+          480,
+          960,
+          1600
+        ],
+        "formats": [
+          "webp",
+          "jpg"
+        ],
+        "w": 1600,
+        "h": 855
+      }
+    ],
+    "ogImage": "img/21319-central-perk/og.jpg",
+    "updatedAt": "2026-12-10"
   },
   {
     "id": "dcfa42949257",
@@ -1481,6 +2008,84 @@
     "updatedAt": "2026-12-08"
   },
   {
+    "id": "3c99f6c36977",
+    "slug": "77013-escape-from-the-lost-tomb",
+    "setNumber": "77013",
+    "name": "Escape from the Lost Tomb",
+    "brand": "LEGO",
+    "theme": "Indiana Jones",
+    "year": 2023,
+    "pieces": 600,
+    "ages": "8+",
+    "tags": [],
+    "condition": "New, factory sealed",
+    "status": "sold",
+    "featured": false,
+    "price": 35,
+    "quantity": null,
+    "description": "Indiana Jones in the Well of Souls from Raiders of the Lost Ark: towering Anubis statues, collapsing walls and a mummy, with Indy and friends. A great adventure set for movie fans.",
+    "highlights": [
+      "Raiders of the Lost Ark scene",
+      "Anubis statues and a mummy",
+      "Indiana Jones minifigure"
+    ],
+    "images": [
+      {
+        "path": "img/77013-escape-from-the-lost-tomb/actual-1",
+        "kind": "actual",
+        "caption": "Front of box",
+        "alt": "Escape from the Lost Tomb (77013): front of box, photo of the actual item",
+        "widths": [
+          480,
+          960,
+          1600
+        ],
+        "formats": [
+          "webp",
+          "jpg"
+        ],
+        "w": 3770,
+        "h": 3941
+      },
+      {
+        "path": "img/77013-escape-from-the-lost-tomb/official-1",
+        "kind": "official",
+        "caption": "Official LEGO product image (built model)",
+        "alt": "Escape from the Lost Tomb (77013) built model, official LEGO product image",
+        "widths": [
+          480,
+          960,
+          1600
+        ],
+        "formats": [
+          "webp",
+          "jpg"
+        ],
+        "w": 2400,
+        "h": 1800
+      },
+      {
+        "path": "img/77013-escape-from-the-lost-tomb/actual-2",
+        "kind": "actual",
+        "caption": "Box end (stacked)",
+        "alt": "Escape from the Lost Tomb (77013): box end (stacked), photo of the actual item",
+        "widths": [
+          480,
+          960,
+          1600
+        ],
+        "formats": [
+          "webp",
+          "jpg"
+        ],
+        "w": 4284,
+        "h": 5712
+      }
+    ],
+    "ogImage": "img/77013-escape-from-the-lost-tomb/og.jpg",
+    "updatedAt": "2026-12-10"
+  },
+  {
     "id": "cdae20fe390a",
     "slug": "71371-propeller-mario-power-up-pack",
     "setNumber": "71371",
@@ -1615,5 +2220,159 @@
     ],
     "ogImage": "img/cs6901-the-office-dunder-mifflin-scranton-branch-construction-set/og.jpg",
     "updatedAt": "2026-12-08"
+  },
+  {
+    "id": "ab6a7a4487d2",
+    "slug": "21331-sonic-the-hedgehog-green-hill-zone",
+    "setNumber": "21331",
+    "name": "Sonic the Hedgehog – Green Hill Zone",
+    "brand": "LEGO",
+    "theme": "Ideas",
+    "year": 2022,
+    "pieces": 1125,
+    "ages": "18+",
+    "tags": [],
+    "condition": "New, factory sealed",
+    "status": "sold",
+    "featured": false,
+    "price": 100,
+    "quantity": null,
+    "description": "The first level of the classic Sonic game, brick-built: the checkered Green Hill Zone with its famous loop, golden rings, Badniks and Dr. Eggman in his flying machine, plus a brick-built Sonic. A LEGO Ideas fan design (#039) and a colorful display piece for retro gaming fans.",
+    "highlights": [
+      "LEGO Ideas #039",
+      "1,125 pieces",
+      "Sonic, Dr. Eggman and Badniks"
+    ],
+    "images": [
+      {
+        "path": "img/21331-sonic-the-hedgehog-green-hill-zone/actual-1",
+        "kind": "actual",
+        "caption": "Front of box",
+        "alt": "Sonic the Hedgehog – Green Hill Zone (21331): front of box, photo of the actual item",
+        "widths": [
+          480,
+          960,
+          1600
+        ],
+        "formats": [
+          "webp",
+          "jpg"
+        ],
+        "w": 5696,
+        "h": 3712
+      },
+      {
+        "path": "img/21331-sonic-the-hedgehog-green-hill-zone/official-1",
+        "kind": "official",
+        "caption": "Official LEGO product image (built model)",
+        "alt": "Sonic the Hedgehog – Green Hill Zone (21331) built model, official LEGO product image",
+        "widths": [
+          480,
+          960
+        ],
+        "formats": [
+          "webp",
+          "jpg"
+        ],
+        "w": 1200,
+        "h": 699
+      },
+      {
+        "path": "img/21331-sonic-the-hedgehog-green-hill-zone/actual-2",
+        "kind": "actual",
+        "caption": "Front and bottom edge of box",
+        "alt": "Sonic the Hedgehog – Green Hill Zone (21331): front and bottom edge of box, photo of the actual item",
+        "widths": [
+          480,
+          960,
+          1600
+        ],
+        "formats": [
+          "webp",
+          "jpg"
+        ],
+        "w": 5712,
+        "h": 3483
+      }
+    ],
+    "ogImage": "img/21331-sonic-the-hedgehog-green-hill-zone/og.jpg",
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "id": "43d2dda3b51b",
+    "slug": "10291-queer-eye-the-fab-5-loft",
+    "setNumber": "10291",
+    "name": "Queer Eye – The Fab 5 Loft",
+    "brand": "LEGO",
+    "theme": "Creator Expert",
+    "year": 2021,
+    "pieces": 974,
+    "ages": "18+",
+    "tags": [],
+    "condition": "New, factory sealed",
+    "status": "sold",
+    "featured": false,
+    "price": 45,
+    "quantity": null,
+    "description": "The Fab 5's loft from Queer Eye, with a lounge, kitchen and makeover spaces packed with small details. It comes with minifigures of Tan, Jonathan, Bobby, Karamo and Antoni, and makes a fun, upbeat display piece for fans of the show.",
+    "highlights": [
+      "Tan, Jonathan, Bobby, Karamo and Antoni minifigures",
+      "974 pieces",
+      "Detailed loft with makeover scenes"
+    ],
+    "images": [
+      {
+        "path": "img/10291-queer-eye-the-fab-5-loft/actual-1",
+        "kind": "actual",
+        "caption": "Front of box",
+        "alt": "Queer Eye – The Fab 5 Loft (10291): front of box, photo of the actual item",
+        "widths": [
+          480,
+          960,
+          1600
+        ],
+        "formats": [
+          "webp",
+          "jpg"
+        ],
+        "w": 4032,
+        "h": 3024
+      },
+      {
+        "path": "img/10291-queer-eye-the-fab-5-loft/official-1",
+        "kind": "official",
+        "caption": "Official LEGO product image (built model)",
+        "alt": "Queer Eye – The Fab 5 Loft (10291) built model, official LEGO product image",
+        "widths": [
+          480,
+          960
+        ],
+        "formats": [
+          "webp",
+          "jpg"
+        ],
+        "w": 1592,
+        "h": 888
+      },
+      {
+        "path": "img/10291-queer-eye-the-fab-5-loft/actual-2",
+        "kind": "actual",
+        "caption": "Back of box",
+        "alt": "Queer Eye – The Fab 5 Loft (10291): back of box, photo of the actual item",
+        "widths": [
+          480,
+          960,
+          1600
+        ],
+        "formats": [
+          "webp",
+          "jpg"
+        ],
+        "w": 4032,
+        "h": 3024
+      }
+    ],
+    "ogImage": "img/10291-queer-eye-the-fab-5-loft/og.jpg",
+    "updatedAt": "2026-12-10"
   }
 ]
