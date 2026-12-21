@@ -1,4 +1,4 @@
-import { contactMessage, formatPrice, messengerUrl, esc } from './shared.js';
+import { conditionBadge, contactMessage, formatPrice, messengerUrl, esc } from './shared.js';
 
 const data = JSON.parse(document.getElementById('site-data').textContent);
 const { settings } = data;
@@ -27,7 +27,7 @@ function renderBundle() {
   const list = document.querySelector('.bundle-list');
   const items = bundle.map((id) => byId.get(id));
   list.innerHTML = items.length
-    ? items.map((it) => `<li><span>${esc(it.setNumber)} ${esc(it.name)}${it.status === 'reserved' ? ' <em>(reserved)</em>' : ''}</span><span>${esc(formatPrice(it.price))}</span><button type="button" class="icon-btn" data-remove="${esc(it.id)}" aria-label="Remove ${esc(it.name)}">✕</button></li>`).join('')
+    ? items.map((it) => `<li><span>${esc(it.setNumber)} ${esc(it.name)}${it.status === 'reserved' ? ' <em>(reserved)</em>' : ''} ${conditionBadge(it.condition)}</span><span>${esc(formatPrice(it.price))}</span><button type="button" class="icon-btn" data-remove="${esc(it.id)}" aria-label="Remove ${esc(it.name)}">✕</button></li>`).join('')
     : '<li class="muted">No sets yet. Tap “+ Bundle” on any set.</li>';
   const total = items.reduce((s, it) => s + (Number(it.price) || 0), 0);
   document.querySelector('.bundle-total').textContent = items.length ? `Asking prices add up to ${formatPrice(total)}` : '';

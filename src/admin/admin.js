@@ -1,11 +1,11 @@
 import { GitHub, GitHubError } from './github.js';
 import { decode, ogImage, render, variants } from './images.js';
 import {
-  STATUSES, esc, formatPrice, publicListings, publicSettings, renderProductMain, slugify,
+  REFERENCE_CAPTION, STATUSES, esc, formatPrice, publicListings, publicSettings, renderProductMain, slugify,
 } from './shared.js';
 
 const TOKEN_KEY = 'lego-admin-token';
-const CONDITIONS = ['New, factory sealed', 'New, open box', 'Used, complete', 'Used, incomplete'];
+const CONDITIONS = ['New, factory sealed', 'New in box', 'Open / Used'];
 const app = document.getElementById('app');
 const modal = document.getElementById('modal');
 const modalBody = document.getElementById('modal-body');
@@ -277,14 +277,16 @@ function editView(id) {
 
   <section class="card"><div class="row" style="justify-content:space-between"><h2 style="margin:0">Photos</h2>
     <label class="btn primary" style="display:inline-block">Upload photos<input id="upload" type="file" accept="image/*" multiple hidden></label></div>
-    <p class="small muted">The first photo is the cover. Always include photos of the actual item. Official images are labeled automatically for buyers.</p>
+    <p class="small muted">The first photo is the cover. Always include photos of the actual item. For open/used sets, upload a stock photo you have permission to use, then set it to “Reference image”: it becomes the cover and gets the “actual item is used/open” caption.</p>
     <div class="imgs">${(it.images || []).map((im, i) => `<div class="imgcard ${i === 0 ? 'cover' : ''}" data-i="${i}">
       <div class="thumb"><img src="${esc(imgUrl(im.path, im.widths[Math.min(1, im.widths.length - 1)], im.formats.includes('jpg') ? 'jpg' : im.formats[0]))}" alt=""></div>
       <div class="row"><button type="button" data-img="left" aria-label="Move earlier">◀</button><button type="button" data-img="right" aria-label="Move later">▶</button>
       ${i ? '<button type="button" data-img="cover">Make cover</button>' : '<span class="tag">Cover</span>'}<button type="button" data-img="edit">Rotate / crop</button><button type="button" data-img="remove" class="danger" aria-label="Remove photo">✕</button></div>
-      <select data-imgf="kind"><option value="actual" ${im.kind === 'actual' ? 'selected' : ''}>Actual item photo</option><option value="official" ${im.kind === 'official' ? 'selected' : ''}>Official image</option></select>
+      <select data-imgf="kind"><option value="actual" ${im.kind === 'actual' ? 'selected' : ''}>Actual item photo</option><option value="official" ${im.kind === 'official' ? 'selected' : ''}>Official image</option><option value="reference" ${im.kind === 'reference' ? 'selected' : ''}>Reference image (used/open set)</option></select>
       <input data-imgf="caption" value="${esc(im.caption)}" placeholder="Caption (e.g. Front of box)">
       <input data-imgf="alt" value="${esc(im.alt)}" placeholder="Alt text for screen readers">
+      ${im.kind === 'actual' ? '' : `<input data-imgf="credit" value="${esc(im.credit || '')}" placeholder="Credit / license shown to buyers">
+      <input data-imgf="creditUrl" value="${esc(im.creditUrl || '')}" placeholder="Source link (https://…)">`}
     </div>`).join('') || '<p class="muted">No photos yet.</p>'}</div>
   </section>
 
@@ -363,8 +365,16 @@ function editView(id) {
   app.querySelector('.imgs').addEventListener('input', (e) => {
     const k = e.target.dataset.imgf;
     if (!k) return;
-    it.images[Number(e.target.closest('[data-i]').dataset.i)][k] = e.target.value;
+    const i = Number(e.target.closest('[data-i]').dataset.i);
+    const im = it.images[i];
+    im[k] = e.target.value;
     touch(it);
+    if (k === 'kind' && im.kind === 'reference') {
+      im.caption = REFERENCE_CAPTION;
+      im.alt = `Reference image of ${it.name} (${it.setNumber}), not the actual item`;
+      it.images.unshift(it.images.splice(i, 1)[0]);
+      editView(id);
+    }
   });
 
   // pricing
@@ -418,7 +428,7 @@ function ensureSlug(it) {
   return true;
 }
 
-async function addImage(it, source, { kind, caption, alt }, rotation = 0, crop = null, at = null) {
+async function addImage(it, source, { kind, caption, alt, credit, creditUrl }, rotation = 0, crop = null, at = null) {
   const canvas = render(source, rotation, crop);
   const { files, meta } = await variants(canvas);
   const path = `img/${it.slug}/u-${uid(8)}`;
@@ -426,7 +436,7 @@ async function addImage(it, source, { kind, caption, alt }, rotation = 0, crop =
     S.pending.set(`content/${path}${f.suffix}`, f.blob);
     S.urls.set(`${path}${f.suffix}`, URL.createObjectURL(f.blob));
   }
-  const rec = { id: uid(10), path, kind, caption, alt: alt || `${it.name} (${it.setNumber}): ${caption.toLowerCase()}`, ...meta };
+  const rec = { id: uid(10), path, kind, caption, alt: alt || `${it.name} (${it.setNumber}): ${caption.toLowerCase()}`, ...(credit ? { credit, creditUrl } : {}), ...meta };
   if (at === null) it.images.push(rec); else it.images.splice(at, 0, rec);
   touch(it);
   return rec;

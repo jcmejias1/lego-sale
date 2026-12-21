@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { test } from 'node:test';
 import {
-  contactMessage, esc, formatPrice, messengerUrl, publicListings, publicSettings, renderCard, slugify, makeImgUrl,
+  contactMessage, esc, formatPrice, messengerUrl, publicListings, publicSettings, renderCard, renderProductMain, slugify, makeImgUrl,
 } from '../src/shared.js';
 
 const item = (o = {}) => ({
@@ -67,4 +67,23 @@ test('committed public data contains no private fields', () => {
   const text = JSON.stringify(listings);
   for (const k of ['"pricing"', '"review"', '"notes"', '"rationale"', '"sources"']) assert.ok(!text.includes(k), k);
   for (const l of listings) assert.ok(l.images.length > 0, `${l.setNumber} has images`);
+});
+
+test('open/used sets get a text badge on cards, product pages and messages', () => {
+  const ctx = { base: '/', imgUrl: makeImgUrl('/') };
+  const used = item({ condition: 'Open / Used' });
+  assert.match(renderCard(used, ctx), /card-cond"><span class="badge badge-cond">Open \/ Used</);
+  assert.match(renderProductMain(used, { pickup: {} }, ctx), /price-row">.*badge-cond">Open \/ Used</);
+  assert.match(contactMessage([used, item({ id: 'b' })]), /\(\$35, open\/used\)/);
+  for (const condition of ['New, factory sealed', 'New in box']) {
+    assert.doesNotMatch(renderCard(item({ condition }), ctx), /badge-cond/);
+  }
+});
+
+test('reference images carry the caption and credit, and unsafe credit links are dropped', () => {
+  const ctx = { base: '/', imgUrl: makeImgUrl('/') };
+  const im = { path: 'p', kind: 'reference', caption: '', alt: '', widths: [480], formats: ['jpg'], credit: 'By A, CC BY', creditUrl: 'javascript:x' };
+  const [pub] = publicListings({ items: [item({ images: [im] })] });
+  assert.equal(pub.images[0].creditUrl, '');
+  assert.match(renderProductMain(pub, { pickup: {} }, ctx), /Reference image — actual item is used\/open\.<\/strong> <small class="credit">By A, CC BY/);
 });

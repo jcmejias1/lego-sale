@@ -5,6 +5,7 @@ import { fileURLToPath } from 'node:url';
 import {
   esc,
   formatPrice,
+  isUsed,
   makeImgUrl,
   picture,
   productUrl,
@@ -115,7 +116,7 @@ function homePage() {
   const available = visible.filter((i) => i.status === 'available');
   const featured = available.filter((i) => i.featured).slice(0, 3);
   const themes = themeOptions(visible);
-  const conditions = [...new Set(visible.map((i) => i.condition))];
+  const conditions = [...new Set(visible.map((i) => i.condition))].sort();
   const prices = visible.map((i) => Number(i.price)).filter((n) => !Number.isNaN(n) && n > 0);
   const maxPrice = prices.length ? Math.max(...prices) : 0;
   const sorted = [...visible].sort((a, b) => (b.featured - a.featured) || (Number(b.price) || 0) - (Number(a.price) || 0));
@@ -126,7 +127,7 @@ function homePage() {
 <section class="hero">
   <div class="hero-copy">
     <p class="eyebrow">Lake Wylie, SC · Local pickup</p>
-    <h1>Factory-sealed LEGO sets, ready for a new shelf.</h1>
+    <h1>LEGO sets, ready for a new shelf.</h1>
     <p class="lead">${esc(settings.tagline)}</p>
     <div class="hero-stats"><span><strong>${available.length}</strong> sets available</span><span><strong>${themes.length}</strong> themes</span><span>Pickup at <strong>${esc(settings.pickup?.name || '')}</strong></span></div>
     <div class="hero-cta"><a class="btn btn-primary" href="#sets">Browse the sets</a><a class="btn btn-ghost" href="#pickup">How pickup works</a></div>
@@ -156,8 +157,8 @@ function homePage() {
   </ol></div>
 </section>`;
   return shell({
-    title: `${settings.siteTitle}: sealed sets, local pickup`,
-    description: `${available.length} factory-sealed LEGO sets (Star Wars, Harry Potter, NINJAGO, Animal Crossing and more) with clear asking prices. Pickup in the Lake Wylie / Clover, SC area.`,
+    title: `${settings.siteTitle}: new and used sets, local pickup`,
+    description: `${available.length} new and used LEGO sets (Star Wars, Harry Potter, NINJAGO, Animal Crossing and more) with clear asking prices. Pickup in the Lake Wylie / Clover, SC area.`,
     path: base,
     ogImage: 'img/og-home.jpg',
     body,
@@ -179,7 +180,7 @@ function productPage(it) {
       '@type': 'Offer',
       price: String(it.price),
       priceCurrency: 'USD',
-      itemCondition: 'https://schema.org/NewCondition',
+      itemCondition: `https://schema.org/${isUsed(it.condition) ? 'Used' : 'New'}Condition`,
       availability: it.status === 'sold' ? 'https://schema.org/SoldOut' : it.status === 'reserved' ? 'https://schema.org/LimitedAvailability' : 'https://schema.org/InStock',
       url: `${new URL(siteUrl).origin}${productUrl(base, it)}`,
     },
@@ -189,7 +190,7 @@ function productPage(it) {
 ${renderProductMain(it, settings, { base, imgUrl })}
 ${related.length ? `<section class="related" aria-labelledby="rel-h"><h2 id="rel-h">More ${esc(it.theme)}</h2><ul class="grid grid-small">${related.map((r) => renderCard(r, { base, imgUrl })).join('')}</ul></section>` : ''}`;
   return shell({
-    title: `${it.name} (${it.setNumber}) – ${formatPrice(it.price)} | ${settings.siteTitle}`,
+    title: `${it.name} (${it.setNumber})${isUsed(it.condition) ? ', open/used' : ''} – ${formatPrice(it.price)} | ${settings.siteTitle}`,
     description: desc,
     path: productUrl(base, it),
     ogImage: it.ogImage,

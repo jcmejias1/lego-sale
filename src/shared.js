@@ -56,6 +56,8 @@ export function publicListings(inventory) {
         kind: im.kind,
         caption: im.caption || '',
         alt: im.alt || '',
+        credit: im.credit || '',
+        creditUrl: /^https:\/\//.test(im.creditUrl || '') ? im.creditUrl : '',
         widths: im.widths,
         formats: im.formats,
         w: im.w,
@@ -87,7 +89,7 @@ export function contactMessage(items, pickupName) {
     const it = items[0];
     return `Hi! Is LEGO ${itemLabel(it)} (${formatPrice(it.price)}, ${it.condition || 'sealed'}) still available${where}?`;
   }
-  const lines = items.map((it) => `• ${itemLabel(it)} (${formatPrice(it.price)})`);
+  const lines = items.map((it) => `• ${itemLabel(it)} (${formatPrice(it.price)}${isUsed(it.condition) ? ', open/used' : ''})`);
   const total = items.reduce((sum, it) => sum + (Number(it.price) || 0), 0);
   return [
     `Hi! I'm interested in a bundle of ${items.length} sets from your LEGO sale:`,
@@ -121,17 +123,29 @@ export function statusBadge(status) {
   return `<span class="badge badge-${s}">${esc(STATUS_LABEL[s])}</span>`;
 }
 
+export const REFERENCE_CAPTION = 'Reference image — actual item is used/open.';
+
+export const isUsed = (condition) => /used|open/i.test(condition || '');
+
+/** Text badge for anything opened or used. Shown on cards, product pages and bundles. */
+export function conditionBadge(condition) {
+  return isUsed(condition) ? '<span class="badge badge-cond">Open / Used</span>' : '';
+}
+
 export function productUrl(base, it) {
   return `${base}sets/${it.slug}/`;
 }
+
+const each = (it) => (it.quantity > 1 ? ' <small class="each">each</small>' : '');
 
 export function renderCard(it, { base, imgUrl }) {
   const cover = (it.images || [])[0];
   const qty = it.quantity && it.quantity > 1 ? `<span class="qty">${esc(it.quantity)} available</span>` : '';
   const meta = [it.theme, it.pieces ? `${Number(it.pieces).toLocaleString('en-US')} pcs` : null].filter(Boolean).join(' · ');
-  return `<li class="card" data-id="${esc(it.id)}" data-name="${esc(it.name.toLowerCase())}" data-set="${esc(String(it.setNumber).toLowerCase())}" data-theme="${esc(it.theme)}" data-status="${esc(it.status)}" data-condition="${esc(it.condition)}" data-price="${esc(it.price ?? '')}" data-featured="${it.featured ? 1 : 0}">
+  return `<li class="card" data-id="${esc(it.id)}" data-name="${esc([it.name, ...(it.tags || [])].join(' ').toLowerCase())}" data-set="${esc(String(it.setNumber).toLowerCase())}" data-theme="${esc(it.theme)}" data-status="${esc(it.status)}" data-condition="${esc(it.condition)}" data-price="${esc(it.price ?? '')}" data-featured="${it.featured ? 1 : 0}">
   <a class="card-link" href="${esc(productUrl(base, it))}">
     <div class="card-img">${picture(cover, imgUrl, { sizes: '(min-width: 1100px) 260px, (min-width: 700px) 33vw, 50vw' })}${it.status !== 'available' ? statusBadge(it.status) : ''}</div>
+    ${isUsed(it.condition) ? `<p class="card-cond">${conditionBadge(it.condition)}</p>` : ''}
     <div class="card-body">
       <p class="card-set">${esc(it.setNumber)}</p>
       <h3 class="card-title">${esc(it.name)}</h3>
@@ -139,7 +153,7 @@ export function renderCard(it, { base, imgUrl }) {
     </div>
   </a>
   <div class="card-foot">
-    <span class="price">${esc(formatPrice(it.price))}</span>${qty}
+    <span class="price">${esc(formatPrice(it.price))}${each(it)}</span>${qty}
     ${it.status === 'sold' ? '' : `<button type="button" class="btn-bundle" data-bundle="${esc(it.id)}" aria-pressed="false"><span class="when-off">+ Bundle</span><span class="when-on">✓ In bundle</span></button>`}
   </div>
 </li>`;
@@ -177,7 +191,7 @@ export function renderProductMain(it, settings, { base, imgUrl }) {
     .map(
       (im, i) => `<figure class="slide${i === 0 ? ' is-active' : ''}" data-index="${i}" ${i === 0 ? '' : 'hidden'}>
       <a href="${esc(imgUrl(im.path, im.widths[im.widths.length - 1], im.formats.includes('jpg') ? 'jpg' : im.formats[0]))}" class="zoom" aria-label="Open full-size image">${picture(im, imgUrl, { sizes: '(min-width: 900px) 55vw, 100vw', eager: i === 0 })}</a>
-      <figcaption><span class="kind kind-${esc(im.kind)}">${im.kind === 'official' ? 'Official image' : 'Actual item'}</span> ${esc(im.caption)}</figcaption>
+      <figcaption>${im.kind === 'reference' ? '' : `<span class="kind kind-${esc(im.kind)}">${im.kind === 'official' ? 'Official image' : 'Actual item'}</span> `}${im.kind === 'reference' ? `<strong>${esc(im.caption || REFERENCE_CAPTION)}</strong>` : esc(im.caption)}${im.credit ? ` <small class="credit">${im.creditUrl ? `<a href="${esc(im.creditUrl)}" target="_blank" rel="noopener">${esc(im.credit)}</a>` : esc(im.credit)}</small>` : ''}</figcaption>
     </figure>`,
     )
     .join('');
@@ -189,8 +203,8 @@ export function renderProductMain(it, settings, { base, imgUrl }) {
   <div class="info">
     <p class="eyebrow">${esc(it.theme)} · ${esc(it.setNumber)}</p>
     <h1>${esc(it.name)}</h1>
-    <div class="price-row"><span class="price price-lg">${esc(formatPrice(it.price))}</span>${statusBadge(it.status)}</div>
-    <p class="cond">${esc(it.condition)}</p>
+    <div class="price-row"><span class="price price-lg">${esc(formatPrice(it.price))}${each(it)}</span>${statusBadge(it.status)}${conditionBadge(it.condition)}</div>
+    <p class="cond${isUsed(it.condition) ? ' cond-used' : ''}">${esc(it.condition)}</p>
     <p class="desc">${esc(it.description)}</p>
     ${it.highlights && it.highlights.length ? `<ul class="highlights">${it.highlights.map((h) => `<li>${esc(h)}</li>`).join('')}</ul>` : ''}
     <div class="actions">

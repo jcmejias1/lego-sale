@@ -1,6 +1,6 @@
 # Lake Wylie LEGO Sale
 
-A mobile-friendly storefront for a personal collection of sealed LEGO sets, with local pickup.
+A mobile-friendly storefront for a personal collection of new and used LEGO sets, with local pickup.
 It's a static site on **GitHub Pages**, with an admin UI backed by GitHub itself.
 
 - **Storefront:** `/` (search, filters, bundles, Messenger contact) and `/sets/<slug>/`, one permanent page per set with share previews.
@@ -42,3 +42,8 @@ No secrets are needed to build. `.env.example` lists optional local settings; ne
 - **Acceptable use:** Pages isn't meant to host an online business or e-commerce site. This is a personal one-off sale
   of a private collection with no checkout or payments. If it ever grows into a business, move to a commercial-friendly host.
 - Individual files must stay < 100 MB (photos here are < 1 MB each).
+
+## Condition labels and reference images
+
+- Conditions: `New, factory sealed`, `New in box` (seals not confirmed) and `Open / Used`. Anything matching "open" or "used" gets the text badge on cards, product pages and bundles.
+- An image with kind `reference` is a licensed stand-in, never the actual item. It carries a fixed caption plus `credit` and `creditUrl`. Current ones are LDraw.org Official Model Repository renders (CC BY 2.0).
