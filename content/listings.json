@@ -990,6 +990,103 @@
     "updatedAt": "2026-12-08"
   },
   {
+    "id": "81227c260631",
+    "slug": "75357-ghost-and-phantom-ii",
+    "setNumber": "75357",
+    "name": "Ghost & Phantom II",
+    "brand": "LEGO",
+    "theme": "Star Wars",
+    "year": 2023,
+    "pieces": 1394,
+    "ages": "10+",
+    "tags": [],
+    "condition": "Open / Used",
+    "status": "available",
+    "featured": false,
+    "price": 100,
+    "quantity": null,
+    "description": "The Spectres' Ghost with its detachable Phantom II shuttle, from Star Wars: Ahsoka, built. Used/open set. Contents have not been fully inventoried; see actual photos for included items.",
+    "highlights": [],
+    "images": [
+      {
+        "path": "img/75357-ghost-and-phantom-ii/reference-1",
+        "kind": "reference",
+        "caption": "Reference image — actual item is used/open.",
+        "alt": "Official LEGO product image of Ghost & Phantom II (75357), not the actual item",
+        "credit": "Official LEGO product image",
+        "creditUrl": "",
+        "widths": [
+          480
+        ],
+        "formats": [
+          "webp",
+          "jpg"
+        ],
+        "w": 938,
+        "h": 945
+      },
+      {
+        "path": "img/75357-ghost-and-phantom-ii/dec29-1",
+        "kind": "actual",
+        "caption": "Built, side view",
+        "alt": "Ghost & Phantom II: built, side view, photo of the actual item",
+        "credit": "",
+        "creditUrl": "",
+        "widths": [
+          480,
+          960,
+          1600
+        ],
+        "formats": [
+          "webp",
+          "jpg"
+        ],
+        "w": 3387,
+        "h": 3024
+      },
+      {
+        "path": "img/75357-ghost-and-phantom-ii/dec29-2",
+        "kind": "actual",
+        "caption": "Built, with the Phantom II docked",
+        "alt": "Ghost & Phantom II: built, with the phantom ii docked, photo of the actual item",
+        "credit": "",
+        "creditUrl": "",
+        "widths": [
+          480,
+          960,
+          1600
+        ],
+        "formats": [
+          "webp",
+          "jpg"
+        ],
+        "w": 3669,
+        "h": 3024
+      },
+      {
+        "path": "img/75357-ghost-and-phantom-ii/dec29-3",
+        "kind": "actual",
+        "caption": "Top detail",
+        "alt": "Ghost & Phantom II: top detail, photo of the actual item",
+        "credit": "",
+        "creditUrl": "",
+        "widths": [
+          480,
+          960,
+          1600
+        ],
+        "formats": [
+          "webp",
+          "jpg"
+        ],
+        "w": 4032,
+        "h": 3024
+      }
+    ],
+    "ogImage": "img/75357-ghost-and-phantom-ii/og.jpg",
+    "updatedAt": "2026-12-29"
+  },
+  {
     "id": "0af744515a05",
     "slug": "75379-r2-d2",
     "setNumber": "75379",
@@ -4775,5 +4872,102 @@
     ],
     "ogImage": "img/30580-santa-claus-polybag-set/og.jpg",
     "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "ff490376e7e4",
+    "slug": "75362-ahsoka-tanos-t-6-jedi-shuttle",
+    "setNumber": "75362",
+    "name": "Ahsoka Tano's T-6 Jedi Shuttle",
+    "brand": "LEGO",
+    "theme": "Star Wars",
+    "year": 2023,
+    "pieces": 599,
+    "ages": "9+",
+    "tags": [],
+    "condition": "Open / Used",
+    "status": "available",
+    "featured": false,
+    "price": 80,
+    "quantity": null,
+    "description": "Ahsoka's red-and-grey T-6 Jedi shuttle from Star Wars: Ahsoka, built, with the minifigures shown in the photos. Used/open set. Contents have not been fully inventoried; see actual photos for included items.",
+    "highlights": [],
+    "images": [
+      {
+        "path": "img/75362-ahsoka-tanos-t-6-jedi-shuttle/reference-1",
+        "kind": "reference",
+        "caption": "Reference image — actual item is used/open.",
+        "alt": "Official LEGO product image of Ahsoka Tano's T-6 Jedi Shuttle (75362), not the actual item",
+        "credit": "Official LEGO product image",
+        "creditUrl": "",
+        "widths": [
+          480
+        ],
+        "formats": [
+          "webp",
+          "jpg"
+        ],
+        "w": 552,
+        "h": 562
+      },
+      {
+        "path": "img/75362-ahsoka-tanos-t-6-jedi-shuttle/dec29-1",
+        "kind": "actual",
+        "caption": "Built, top view",
+        "alt": "Ahsoka Tano's T-6 Jedi Shuttle: built, top view, photo of the actual item",
+        "credit": "",
+        "creditUrl": "",
+        "widths": [
+          480,
+          960,
+          1600
+        ],
+        "formats": [
+          "webp",
+          "jpg"
+        ],
+        "w": 5712,
+        "h": 4284
+      },
+      {
+        "path": "img/75362-ahsoka-tanos-t-6-jedi-shuttle/dec29-2",
+        "kind": "actual",
+        "caption": "Built, front view",
+        "alt": "Ahsoka Tano's T-6 Jedi Shuttle: built, front view, photo of the actual item",
+        "credit": "",
+        "creditUrl": "",
+        "widths": [
+          480,
+          960,
+          1600
+        ],
+        "formats": [
+          "webp",
+          "jpg"
+        ],
+        "w": 5712,
+        "h": 4284
+      },
+      {
+        "path": "img/75362-ahsoka-tanos-t-6-jedi-shuttle/dec29-3",
+        "kind": "actual",
+        "caption": "Cockpit and minifigures",
+        "alt": "Ahsoka Tano's T-6 Jedi Shuttle: cockpit and minifigures, photo of the actual item",
+        "credit": "",
+        "creditUrl": "",
+        "widths": [
+          480,
+          960,
+          1600
+        ],
+        "formats": [
+          "webp",
+          "jpg"
+        ],
+        "w": 4032,
+        "h": 3024
+      }
+    ],
+    "ogImage": "img/75362-ahsoka-tanos-t-6-jedi-shuttle/og.jpg",
+    "updatedAt": "2026-12-29"
   }
 ]
